@@ -26,29 +26,31 @@ A Full Stack Employee Management System built with **Java Spring Boot**, **MySQL
 
 ## 📁 Project Structure
 
+```text
 employee-management-system/
-│
-├── src/main/java/com/ems/
-│   ├── controller/
-│   │   └── EmployeeController.java
-│   ├── model/
-│   │   └── Employee.java
-│   ├── repository/
-│   │   └── EmployeeRepository.java
-│   ├── service/
-│   │   └── EmployeeService.java
-│   ├── config/
-│   │   └── CorsConfig.java
-│   └── EmployeeManagementSystemApplication.java
-│
-├── src/main/resources/
-│   └── application.properties
-│
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/
+│   │   │       └── ems/
+│   │   │           ├── config/
+│   │   │           │   └── CorsConfig.java
+│   │   │           ├── controller/
+│   │   │           │   └── EmployeeController.java
+│   │   │           ├── model/
+│   │   │           │   └── Employee.java
+│   │   │           ├── repository/
+│   │   │           │   └── EmployeeRepository.java
+│   │   │           ├── service/
+│   │   │           │   └── EmployeeService.java
+│   │   │           └── EmployeeManagementSystemApplication.java
+│   │   └── resources/
+│   │       └── application.properties
+│   └── test/
 ├── frontend/
 │   ├── index.html
 │   ├── style.css
 │   └── app.js
-│
 └── pom.xml
 
 ## ⚙️ How to Run
