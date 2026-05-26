@@ -52,6 +52,7 @@ employee-management-system/
 │   ├── style.css
 │   └── app.js
 └── pom.xml
+```
 
 ## ⚙️ How to Run
 
